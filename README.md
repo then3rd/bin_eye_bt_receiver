@@ -27,6 +27,8 @@ Usage: bin_eye_bt_receiver [OPTIONS]
 Options:
   -u, --uuid <UUID>  UUID of scaner [default: 8a8478c9-2ca8-404b-a0de-101f34ab71ae]
   -k, --keyboard     Enable keyboard output
+  -n, --no-carriage-return  Disable appending a CR character (Return/Enter) after the barcode contents
+  -t, --tab-newline  Replace newline characters within the barcode contents with a Tab character
   -h, --help         Print help
   -V, --version      Print version
 ```
